@@ -1,0 +1,1 @@
+import{a,b}from"./parte-chunk-2C3QYMFY.js";import"./parte-chunk-NSFIVWKJ.js";import"./parte-chunk-KYBPBAY4.js";import"./parte-chunk-YC3646DP.js";import"./parte-chunk-JIEEVU65.js";export{a as EQUIPE,b as ficticios};
