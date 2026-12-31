@@ -1,0 +1,1 @@
+import{a,b,c,d,e,f,g,h,i,j,k,l}from"./parte-chunk-GRAAWDMU.js";import"./parte-chunk-KYBPBAY4.js";import"./parte-chunk-YC3646DP.js";import"./parte-chunk-JIEEVU65.js";export{b as AVISO_DIAS,a as FORMATO,f as abrirCopia,e as copiar,c as digital,d as leiturasDaCopia,i as lotesDaCopia,h as paraConferir,l as refazer,j as regrasTemporarias,k as restauracao,g as sinais};
